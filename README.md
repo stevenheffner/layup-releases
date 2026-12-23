@@ -22,7 +22,7 @@ This is an early, invite-only build. You can sign in only after Steven has added
 
 ## What you need
 
-- **A Mac running macOS 13 or newer, or a PC running Windows 10 or 11.** Layup does not run on an iPhone, an iPad or a Chromebook.
+- **A Mac running macOS 14 or newer, or a PC running Windows 10 or 11.** Layup does not run on an iPhone, an iPad or a Chromebook.
 - **Headphones.** Earbuds, AirPods or a headset are all fine. Without them, your microphone picks up the other person and the tips get mixed up.
 - **The Google email Steven invited.** If you're not sure which one, ask him.
 - **On a Mac, your Mac password.** macOS asks for it a couple of times during setup. Windows doesn't ask for one.
@@ -243,6 +243,6 @@ Quit Layup (Layup's icon → **Quit Layup**), open it again, and try once more. 
 
 ## Your privacy
 
-- **Audio never leaves your computer.** Layup turns the call into text as it goes, and no recording is kept.
+- **Layup never records or stores audio.** It goes to Deepgram, which turns it into text as you talk.
 - The text of each call, the tips and the report card are saved on your computer. A text-only copy also goes to your Layup account, so your report cards work and Steven can look into a call you sent feedback about.
 - To stop keeping transcripts in your account, go to **Settings** → **Data and Privacy** and switch off **Keep call transcripts in my account**. **Delete all stored calls** on the same page removes the ones already there.
